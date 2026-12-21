@@ -672,7 +672,7 @@ Mappings:
       AMI: ami-08f083c12f82733f6
   DBTypeMap:
     postgres:
-      Version: '17.6'
+      Version: '17.12'
       License: 'postgresql-license'
       ParameterGroup: 'perf-test-param-group-postgres17'
       FromPort: '5432'
