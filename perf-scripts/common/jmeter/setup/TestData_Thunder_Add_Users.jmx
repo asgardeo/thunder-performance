@@ -600,7 +600,8 @@ if (defaultOrg) {
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
                 <stringProp name="Argument.value">{&#xd;
-  &quot;name&quot;: &quot;customer&quot;,&#xd;
+  &quot;handle&quot;: &quot;customer&quot;,&#xd;
+  &quot;displayName&quot;: &quot;customer&quot;,&#xd;
   &quot;ouId&quot;: &quot;${__property(default_org_id)}&quot;,&#xd;
   &quot;schema&quot;: {&#xd;
     &quot;username&quot;: {&#xd;
